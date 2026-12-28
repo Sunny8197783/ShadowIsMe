@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a6cef58b0dbedf742bc5bb79a8e27e7b, type: 3}
+  m_Name: ComboData_Shadow
+  m_EditorClassIdentifier: EncoreOfShadows.Runtime::EncoreOfShadows.Data.ComboData
+  _steps:
+  - AnimationState: Attack1
+    Startup: 0.06
+    Active: 0.1
+    Recovery: 0.16
+    Damage: 12
+    Radius: 2.2
+    ArcDegrees: 150
+    ForwardOffset: 0.6
+    LungeDistance: 0.8
+  - AnimationState: Attack2
+    Startup: 0.06
+    Active: 0.1
+    Recovery: 0.16
+    Damage: 14
+    Radius: 2.2
+    ArcDegrees: 150
+    ForwardOffset: 0.6
+    LungeDistance: 0.9
+  - AnimationState: Attack3
+    Startup: 0.1
+    Active: 0.12
+    Recovery: 0.26
+    Damage: 26
+    Radius: 2.8
+    ArcDegrees: 220
+    ForwardOffset: 0.6
+    LungeDistance: 1.4
