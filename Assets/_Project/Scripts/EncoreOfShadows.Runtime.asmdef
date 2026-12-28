@@ -1,0 +1,26 @@
+{
+    "name": "EncoreOfShadows.Runtime",
+    "rootNamespace": "EncoreOfShadows",
+    "references": [
+        "Unity.InputSystem",
+        "Unity.RenderPipelines.Core.Runtime",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Cinemachine",
+        "Unity.Cinemachine"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.cinemachine",
+            "expression": "3.0.0",
+            "define": "ENCORE_CINEMACHINE_3"
+        }
+    ],
+    "noEngineReferences": false
+}
