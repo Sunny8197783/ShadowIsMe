@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: M_ShadowEchoGhost
+  m_Shader: {fileID: 4800000, guid: 73977c3826698674ca6cafba578bd4b0, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs: []
+    m_Ints: []
+    m_Floats:
+    - _DissolveStart: 0.18
+    - _FadeExponent: 0.75
+    - _FresnelBoost: 1.2
+    - _FresnelPower: 2.4
+    - _GlitchAmplitude: 0.03
+    - _GlitchRate: 14
+    - _HueShift: 0
+    - _Life: 1
+    - _NoiseScale: 6
+    - _NoiseSpeed: 1.8
+    - _NoiseStrength: 0.35
+    - _ScanlineDensity: 26
+    - _ScanlineSpeed: 1.4
+    - _ScanlineStrength: 0.5
+    m_Colors:
+    - _BodyColor: {r: 0.079999976, g: 0.25999996, b: 0.75, a: 0.38}
+    - _BodyColorOld: {r: 0.33999997, g: 0.11999995, b: 0.72, a: 0.38}
+    - _RimColor: {r: 0.25, g: 1.35, b: 3.2, a: 1}
+    - _RimColorOld: {r: 1.9, g: 0.45, b: 3.4, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
